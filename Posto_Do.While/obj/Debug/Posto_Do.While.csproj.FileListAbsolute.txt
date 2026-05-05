@@ -1,0 +1,7 @@
+C:\Users\to060\Desktop\Projetos\Posto_Do.While\Posto_Do.While\bin\Debug\Posto_Do.While.exe.config
+C:\Users\to060\Desktop\Projetos\Posto_Do.While\Posto_Do.While\bin\Debug\Posto_Do.While.exe
+C:\Users\to060\Desktop\Projetos\Posto_Do.While\Posto_Do.While\bin\Debug\Posto_Do.While.pdb
+C:\Users\to060\Desktop\Projetos\Posto_Do.While\Posto_Do.While\obj\Debug\Posto_Do.While.csproj.AssemblyReference.cache
+C:\Users\to060\Desktop\Projetos\Posto_Do.While\Posto_Do.While\obj\Debug\Posto_Do.While.csproj.CoreCompileInputs.cache
+C:\Users\to060\Desktop\Projetos\Posto_Do.While\Posto_Do.While\obj\Debug\Posto_Do.While.exe
+C:\Users\to060\Desktop\Projetos\Posto_Do.While\Posto_Do.While\obj\Debug\Posto_Do.While.pdb
